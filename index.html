@@ -500,62 +500,62 @@
                         <h2>CVE Bulletin</h2>
                         <div id="cve-bulletin">
                             <p class="disclaimer">Showing CVEs from the last 72 hours with CVSS 7.0+, Network attack vector, Low attack complexity. <strong>[KEV]</strong> indicates CVEs in CISA's Known Exploited Vulnerabilities catalog.</p>
-
 <div class="bulletin-item">
-<p class="cve-id">CVE-2026-155121 · December 18, 2026</p>
-<h3>Mitel MiCollab NuPoint Messaging Command Injection RCE</h3>
-<p>Unauthenticated command injection in Mitel MiCollab enables remote code execution.</p>
-<a href="https://db.gcve.eu/cve/CVE-2026-155121" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-155121" target="_blank">OpenCVE</a>
+<p class="cve-id">CVE-2026-154860 · December 17, 2026</p>
+<h3>A vulnerability was found in BiJetSoft BIOS Report 6</h3>
+<p>A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key . The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.</p>
+<a href="https://db.gcve.eu/cve/CVE-2026-154860" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-154860" target="_blank">OpenCVE</a>
 </div>
 
 <div class="bulletin-item">
-<p class="cve-id">CVE-2026-131524 · December 16, 2026 · updated December 17, 2026 · [KEV]</p>
-<h3>Cisco ASA/FTD VPN Web Server Remote Code Execution</h3>
-<p>Crafted HTTP requests trigger root code execution on Cisco firewalls.</p>
-<a href="https://db.gcve.eu/cve/CVE-2026-131524" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-131524" target="_blank">OpenCVE</a>
+<p class="cve-id">CVE-2026-155295 · December 18, 2026</p>
+<h3>A security vulnerability has been detected in TOTOLINK X6000R 9</h3>
+<p>A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used.</p>
+<a href="https://db.gcve.eu/cve/CVE-2026-155295" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-155295" target="_blank">OpenCVE</a>
 </div>
 
 <div class="bulletin-item">
-<p class="cve-id">CVE-2026-146868 · December 18, 2026 · [KEV]</p>
-<h3>Mitel MiCollab Arbitrary File Upload Remote Code Execution</h3>
-<p>Authenticated attackers upload crafted files to execute arbitrary code remotely.</p>
-<a href="https://db.gcve.eu/cve/CVE-2026-146868" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-146868" target="_blank">OpenCVE</a>
+<p class="cve-id">CVE-2026-154329 · December 16, 2026 · updated December 18, 2026</p>
+<h3>A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging...</h3>
+<p>A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging Operator). When a ClusterLogForwarder custom resource that declares only receiver-type inputs is created in a tenant namespace, the operator reconciles it using its own cluster-wide privileges without verifying that the creator is authorized: it binds the cluster-wide metadata-reader ClusterRole (get, list, and watch on all pods, namespaces, and nodes across the cluster) to a ServiceAccount named in the custom resource, grants that ServiceAccount use of the logging-scc Security Context Constraints (hostPath volumes, arbitrary UIDs), and deploys a collector DaemonSet on every node. On clusters where OLMv0 role aggregation is enabled, a user with namespace-scoped edit or admin permissions can create such a resource without any explicit grant. This can result in cluster-wide information disclosure, including pod specifications with inline environment variable values, and node-level code execution, potentially up to cluster-administrator access.</p>
+<a href="https://db.gcve.eu/cve/CVE-2026-154329" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-154329" target="_blank">OpenCVE</a>
 </div>
 
 <div class="bulletin-item">
-<p class="cve-id">CVE-2026-133146 · December 17, 2026 · updated December 18, 2026 · [KEV]</p>
-<h3>PingAM Self-Service Registration Username Collision Privilege Escalation</h3>
-<p>Reserved-username collision grants temporary elevated access in PingAM.</p>
-<a href="https://db.gcve.eu/cve/CVE-2026-133146" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-133146" target="_blank">OpenCVE</a>
+<p class="cve-id">CVE-2026-154632 · December 16, 2026</p>
+<h3>Source review identified potential credential disclosure in 3scale Operator</h3>
+<p>Source review identified potential credential disclosure in 3scale Operator. Tenant-controlled resource references can make the operator read credentials from another namespace and send them to a tenant-selected endpoint, including through Tenant master credential configuration. Other audit paths involve restore ServiceAccounts with Secret and Pod-exec permissions, backup references and workload images. Consequences depend on the referenced credentials and the operator's effective access.</p>
+<a href="https://db.gcve.eu/cve/CVE-2026-154632" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-154632" target="_blank">OpenCVE</a>
 </div>
 
 <div class="bulletin-item">
-<p class="cve-id">CVE-2026-151754 · December 16, 2026 · updated December 18, 2026 · [KEV]</p>
-<h3>Barracuda Email Security Gateway Mail Log Command Injection</h3>
-<p>Crafted mail metadata triggers OS command injection on gateway.</p>
-<a href="https://db.gcve.eu/cve/CVE-2026-151754" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-151754" target="_blank">OpenCVE</a>
+<p class="cve-id">CVE-2026-155181 · December 18, 2026</p>
+<h3>A vulnerability was identified in DrayTek Vigor2960 1</h3>
+<p>A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. Upgrading to version 1.5.1.7 is recommended to address this issue. It is advisable to upgrade the affected component. The vendor explains: "1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues."</p>
+<a href="https://db.gcve.eu/cve/CVE-2026-155181" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-155181" target="_blank">OpenCVE</a>
 </div>
 
 <div class="bulletin-item">
-<p class="cve-id">CVE-2026-155112 · December 18, 2026 · [KEV]</p>
-<h3>Mitel MiCollab AWV Authenticated Command Injection RCE</h3>
-<p>Authenticated attackers execute arbitrary commands via Mitel MiCollab AWV.</p>
-<a href="https://db.gcve.eu/cve/CVE-2026-155112" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-155112" target="_blank">OpenCVE</a>
+<p class="cve-id">CVE-2022-51036 · December 17, 2026 · [KEV]</p>
+<h3>Landray OA contains an unauthenticated remote code execution vulnerability in the...</h3>
+<p>Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is evaluated as Java code by the formula validation engine. Unauthenticated remote attackers can submit a crafted POST request to execute arbitrary Java code and operating system commands with the privileges of the application server process. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-06-26 (UTC).</p>
+<a href="https://db.gcve.eu/cve/CVE-2022-51036" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2022-51036" target="_blank">OpenCVE</a>
 </div>
 
 <div class="bulletin-item">
-<p class="cve-id">CVE-2026-146857 · December 18, 2026 · updated December 19, 2026 · [KEV]</p>
-<h3>Mitel MiCollab AWV SQL Injection to Remote Code Execution</h3>
-<p>Administrative SQL injection in Mitel MiCollab enables OS command execution.</p>
-<a href="https://db.gcve.eu/cve/CVE-2026-146857" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-146857" target="_blank">OpenCVE</a>
+<p class="cve-id">CVE-2026-125148 · December 17, 2026</p>
+<h3>Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to...</h3>
+<p>Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.</p>
+<a href="https://db.gcve.eu/cve/CVE-2026-125148" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-125148" target="_blank">OpenCVE</a>
 </div>
 
 <div class="bulletin-item">
-<p class="cve-id">CVE-2026-146859 · December 18, 2026 · [KEV]</p>
-<h3>Mitel MiCollab AWV Administrative Command Injection RCE</h3>
-<p>Administrative attackers execute commands via crafted input in MiCollab AWV.</p>
-<a href="https://db.gcve.eu/cve/CVE-2026-146859" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-146859" target="_blank">OpenCVE</a>
+<p class="cve-id">CVE-2026-128891 · December 18, 2026</p>
+<h3>IBM Netezza Appliance CallHome 1</h3>
+<p>IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to execute arbitrary code due to use of a format string with an unbounded '%s' placeholder.</p>
+<a href="https://db.gcve.eu/cve/CVE-2026-128891" target="_blank">GCVE</a> · <a href="https://www.opencve.io/cve/CVE-2026-128891" target="_blank">OpenCVE</a>
 </div>
+
 
                         </div>
                     </div>
@@ -590,7 +590,7 @@
             </main>
         </div>
         
-        <p class="timestamp">Last updated: 2026-12-19 14:30 (Europe/Helsinki, UTC2)</p>
+        <p class="timestamp">Last updated: 2026-12-19 14:47 (Europe/Helsinki, UTC2)</p>
         <p class="disclaimer" style="text-align:center;margin-top:20px;font-size:0.75em;color:#666;">
             Auto-generated with AI · Updated regularly · <a href="https://github.com/pastel0510/dashboard" style="color:#888;">Source</a>
         </p>
