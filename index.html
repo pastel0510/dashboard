@@ -271,28 +271,28 @@
                 <div class="sidebar-weather">
                     <div class="weather-header">
                         <h3>Weather</h3>
-                        <div class="smiley-box">(◕ᗡ◕✿)</div>
+                        <div class="smiley-box">{{SMILEY}}</div>
                     </div>
                     <div class="weather-mini">
                         <div class="weather-mini-item">
                             <div class="city">Helsinki</div>
-                            <div class="temp">4°C</div>
+                            <div class="temp">{{HELSINKI_TEMP}}</div>
                         </div>
                         <div class="weather-mini-item">
                             <div class="city">Tampere</div>
-                            <div class="temp">1°C</div>
+                            <div class="temp">{{TAMPERE_TEMP}}</div>
                         </div>
                         <div class="weather-mini-item">
                             <div class="city">Turku</div>
-                            <div class="temp">2°C</div>
+                            <div class="temp">{{TURKU_TEMP}}</div>
                         </div>
                         <div class="weather-mini-item">
                             <div class="city">Oulu</div>
-                            <div class="temp">-1°C</div>
+                            <div class="temp">{{OULU_TEMP}}</div>
                         </div>
                         <div class="weather-mini-item">
                             <div class="city">Rovaniemi</div>
-                            <div class="temp">-2°C</div>
+                            <div class="temp">{{ROVANIEMI_TEMP}}</div>
                         </div>
                     </div>
                     <a href="weather.html" class="full-weather-link">View Full Forecast →</a>
@@ -312,23 +312,23 @@
                     <div id="bunny" class="lightbox-trigger">
                         <img src="https://i.redd.it/it35gmzyrh8i1.jpeg" alt="Bunny">
                     </div>
-                    <p style="margin-top:8px;font-size:0.85em;"><a href="https://www.reddit.com/r/Rabbits/comments/1yokl2c/hoomin_i_know_its_early_but_might_i_trouble_you/" target="_blank" style="color:#00ff88;font-size:0.85em;">View on Reddit</a></p>
+                    <p style="margin-top:8px;font-size:0.85em;">{{BUNNY_REDDIT}}</p>
                 </div>
 
                 <!-- Fox -->
                 <div class="card">
                     <h2>Fox of the Day <a href="https://reddit.com/r/foxes" target="_blank" style="font-size:0.6em;color:#00ff88;">r/foxes</a></h2>
                     <div id="fox" class="lightbox-trigger">
-                        <img src="https://i.redd.it/x7n0qxxvri8i1.jpeg" alt="Fox">
+                        {{FOX_URL}}
                     </div>
-                    <p style="margin-top:8px;font-size:0.85em;"><a href="https://www.reddit.com/r/foxes/comments/1yonx9i/red_fox_provincetown_ma_121726/" target="_blank" style="color:#00ff88;font-size:0.85em;">View on Reddit</a></p>
+                    <p style="margin-top:8px;font-size:0.85em;">{{FOX_REDDIT}}</p>
                 </div>
 
                 <!-- NASA Astronomy Picture of the Day -->
                 <div class="card">
-                    <h2>NASA Picture of the Day <a href="https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/" target="_blank" style="font-size:0.6em;color:#00ff88;">APOD</a></h2>
+                    <h2>NASA Picture of the Day <a href="{{NASA_APOD_LINK}}" target="_blank" style="font-size:0.6em;color:#00ff88;">APOD</a></h2>
                     <div id="nasa" class="lightbox-trigger">
-                        <img src="https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg" alt="Nasa apod">
+                        <img src="https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg" alt="NASA Astronomy Picture of the Day">
                     </div>
                     <p style="margin-top:8px;font-size:0.85em;"><strong>Pinhole Panorama Solargraph</strong><br>
 <small>© Anna Milovanova</small><br>
@@ -339,7 +339,7 @@
                 <div class="card">
                     <h2>xkcd <a href="https://xkcd.com/" target="_blank" style="font-size:0.6em;color:#00ff88;">Official</a></h2>
                     <div id="xkcd" class="lightbox-trigger">
-                        <img src="https://imgs.xkcd.com/comics/tornado_safety_tips.png" alt="Xkcd">
+                        <img src="https://imgs.xkcd.com/comics/tornado_safety_tips.png" alt="xkcd">
                     </div>
                 </div>
             </aside>
@@ -401,24 +401,44 @@
                         <h2>Science & Space</h2>
                         <div id="science-bulletin">
                             <div class="bulletin-item">
-    <h3>SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)</h3>
-    <p>SpaceX readies Starship for double-catch Flight 16 test.</p>
-    <a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos" target="_blank">Read more</a>
+    <h3>SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)</h3>
+    <p>SpaceX fueled booster ahead of first-ever Florida launch.</p>
+    <a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch" target="_blank">Read more</a>
+</div>
+<div class="bulletin-item">
+    <h3>NASA’s New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes</h3>
+    <p>New sun-watching quartet predicts solar storm arrival within 30 minutes.</p>
+    <a href="https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes" target="_blank">Read more</a>
+</div>
+<div class="bulletin-item">
+    <h3>An Ancient Star With Puzzling Chemical Fingerprints</h3>
+    <p>Ancient star may carry chemical fingerprints of the first stars.</p>
+    <a href="https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints" target="_blank">Read more</a>
+</div>
+<div class="bulletin-item">
+    <h3>&#x27;Farting&#x27; comet does something never seen before</h3>
+    <p>Comet 41P did something never seen before, Hubble observed.</p>
+    <a href="https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before" target="_blank">Read more</a>
+</div>
+<div class="bulletin-item">
+    <h3>A common reaction may be damaging sperm in ways fertility tests may miss</h3>
+    <p>Sugar chemistry may harm sperm, fertility tests may miss it.</p>
+    <a href="https://www.scientificamerican.com/article/a-common-reaction-may-be-damaging-sperm-in-ways-fertility-tests-may-miss/" target="_blank">Read more</a>
+</div>
+<div class="bulletin-item">
+    <h3>Wales&#x27; longest drought in 20 years comes to an end</h3>
+    <p>Wales ends longest drought in 20 years after 148 days.</p>
+    <a href="https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o" target="_blank">Read more</a>
 </div>
 <div class="bulletin-item">
     <h3>SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)</h3>
-    <p>SpaceX launches 24 Amazon Kuiper satellites on Falcon 9.</p>
+    <p>SpaceX launched 24 Amazon internet satellites from Florida.</p>
     <a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch" target="_blank">Read more</a>
 </div>
 <div class="bulletin-item">
     <h3>Will we ever be able to accurately predict the northern lights?</h3>
-    <p>Scientists work to improve aurora forecast accuracy.</p>
+    <p>Aurora forecasts need more space mission data and funding.</p>
     <a href="https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights" target="_blank">Read more</a>
-</div>
-<div class="bulletin-item">
-    <h3>A common reaction may be damaging sperm in ways fertility tests may miss</h3>
-    <p>Chemistry of sugar may harm sperm health.</p>
-    <a href="https://www.scientificamerican.com/article/a-common-reaction-may-be-damaging-sperm-in-ways-fertility-tests-may-miss/" target="_blank">Read more</a>
 </div>
 
                         </div>
@@ -570,7 +590,7 @@
             </main>
         </div>
         
-        <p class="timestamp">Last updated: 2026-12-20 08:01 (Europe/Helsinki, UTC2)</p>
+        <p class="timestamp">Last updated: 2026-12-20 06:07 UTC (Europe/Helsinki, {{UTC_OFFSET}})</p>
         <p class="disclaimer" style="text-align:center;margin-top:20px;font-size:0.75em;color:#666;">
             Auto-generated with AI · Updated regularly · <a href="https://github.com/pastel0510/dashboard" style="color:#888;">Source</a>
         </p>
